@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bright English Studio | Inglés online desde cero</title>
+<meta name="description" content="Clases online de inglés para empezar desde el principio, aunque en la escuela no te haya quedado nada.">
+<meta name="theme-color" content="#ffc907">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;700;900&display=swap" rel="stylesheet">
+<style>:root{--acento:#ffc907;--suave:#fde4ec;--rosa:#f7b9cd;--tinta:#1c2737}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px;scrollbar-color:var(--tinta) var(--suave)}
+body{font-family:Barlow,system-ui,sans-serif;font-weight:500;color:var(--tinta);background:#fff;line-height:1.55;font-size:1.125rem;-webkit-font-smoothing:antialiased}
+::selection{background:var(--rosa);color:var(--tinta)}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+a{color:inherit;text-underline-offset:4px}
+[hidden]{display:none!important}
+h1,h2,h3{font-weight:900;line-height:1.05;text-wrap:balance;letter-spacing:-.015em}
+h1{font-size:clamp(3rem,min(10vw,15vh),6rem);line-height:.94;max-width:12ch}
+h2{font-size:clamp(2.2rem,5.5vw,3.8rem);margin-bottom:1.25rem}
+h3{font-size:1.5rem;margin-bottom:.4rem}
+p{max-width:62ch;text-wrap:pretty}
+.saltar{position:absolute;left:-999px}.saltar:focus{left:8px;top:8px;background:#fff;padding:.5rem 1rem;z-index:20}
+.barra{--lado:max(1rem,calc(50% - 600px));position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem var(--lado);background:var(--acento);border-bottom:4px solid var(--tinta)}
+.marca{display:inline-block;background:#fff;border-radius:12px;padding:2px 8px;line-height:0}
+.marca img{height:58px;width:auto}
+nav{display:flex;gap:2rem;font-weight:700}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline;text-decoration-thickness:3px}
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:.8rem 2rem;border-radius:99px;background:var(--tinta);color:#fff;font-weight:700;font-size:1.15rem;text-decoration:none;border:3px solid var(--tinta);text-align:center;transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s}
+.boton:hover{transform:translateY(-3px);box-shadow:0 12px 24px -10px #1c273799}
+.boton.chico{min-height:44px;padding:.4rem 1.3rem;font-size:1rem}
+.boton.borde{background:transparent;color:var(--tinta)}
+main section{padding:clamp(4rem,9vw,7rem) max(1.25rem,calc(50% - 600px))}
+main section.hero{background:var(--acento);min-height:min(calc(100svh - 78px),48rem);display:flex;flex-direction:column;justify-content:space-between;gap:2rem;padding-top:clamp(1.5rem,6vh,4rem);padding-bottom:1.5rem;overflow:hidden}
+.hero-texto p{font-size:clamp(1.15rem,2vw,1.6rem);max-width:34ch;margin:1.2rem 0 1.6rem;line-height:1.4}
+@media (min-width:900px){.hero-texto p{max-width:48ch}}
+.linea{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+.linea::before{content:"";position:absolute;top:24px;left:-50vw;right:-50vw;height:18px;background:var(--tinta);transform-origin:left;animation:trazar 1.4s cubic-bezier(.16,1,.3,1) both}
+.linea li{position:relative;text-align:center}
+.linea a{display:flex;flex-direction:column;align-items:center;text-decoration:none}
+.punto{width:66px;height:66px;border-radius:50%;background:#fff;border:12px solid var(--tinta);transition:transform .3s cubic-bezier(.16,1,.3,1);animation:llegar .6s cubic-bezier(.16,1,.3,1) both}
+.linea a:hover .punto{transform:scale(1.18)}
+.aca .punto{background:var(--rosa)}
+.linea b{font-size:1.75rem;font-weight:900;margin-top:.4rem;line-height:1.1}
+.linea small{font-size:1rem;line-height:1.2}
+.linea li:nth-child(2) .punto{animation-delay:.2s}.linea li:nth-child(3) .punto{animation-delay:.35s}.linea li:nth-child(4) .punto{animation-delay:.5s}.linea li:nth-child(5) .punto{animation-delay:.65s}
+@keyframes trazar{from{transform:scaleX(0)}}
+@keyframes llegar{from{transform:scale(.4)}}
+main section.paradas{background:var(--suave)}
+.intro{margin-bottom:2rem}
+.selector{display:grid;grid-template-columns:repeat(5,1fr);position:relative;margin-bottom:2rem}
+.selector::before{content:"";position:absolute;left:10%;right:10%;top:50%;height:10px;margin-top:-5px;background:var(--tinta)}
+.selector button{position:relative;justify-self:center;width:clamp(56px,15vw,84px);aspect-ratio:1;border-radius:50%;border:7px solid var(--tinta);background:#fff;color:var(--tinta);font:900 clamp(1rem,3.5vw,1.4rem) Barlow,sans-serif;cursor:pointer;transition:background .25s,transform .25s cubic-bezier(.16,1,.3,1)}
+.selector button[aria-pressed=true]{background:var(--acento);transform:scale(1.14)}
+.paneles article{background:#fff;border-radius:16px;padding:clamp(1.5rem,4vw,2.5rem)}
+.js .paneles article{min-height:14rem;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:1rem}
+.paneles article+article{margin-top:1rem}.js .paneles article+article{margin-top:0}
+.paneles h3{font-size:clamp(1.6rem,4vw,2.4rem)}
+main section.paravos{background:var(--tinta);color:#fff}
+.paravos ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));column-gap:4rem}
+.paravos li{display:flex;gap:1rem;align-items:center;padding:1.3rem 0;border-top:2px solid #ffffff2e;font-size:clamp(1.3rem,2.6vw,1.9rem);font-weight:700;line-height:1.25}
+.paravos li::before{content:"";flex:none;width:28px;height:28px;border-radius:50%;background:var(--tinta);border:7px solid var(--acento)}
+.clases{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:start}
+.recorrido{list-style:none}
+.recorrido li{position:relative;padding:0 0 2.5rem 3.8rem}
+.recorrido li::before{content:"";position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:#fff;border:8px solid var(--tinta);z-index:1}
+.recorrido li:not(:last-child)::after{content:"";position:absolute;left:13px;top:30px;bottom:-4px;width:10px;background:var(--tinta)}
+.recorrido li:last-child{padding-bottom:0}.recorrido li:last-child::before{background:var(--acento)}
+.profe{background:var(--suave);border-radius:16px;padding:clamp(1.75rem,4vw,3rem)}
+.profe img{width:100%;border-radius:12px;margin-bottom:1.5rem}
+.lema{font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:900;line-height:1.05;margin-top:1.75rem}
+main section.ebook{background:var(--rosa);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2rem}
+.ebook>div{flex:1 1 460px}
+.preguntas{display:grid;grid-template-columns:1fr 1.3fr;gap:2rem 5rem}
+details{border-bottom:3px solid var(--tinta)}
+summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.3rem 0;font-weight:700;font-size:1.3rem;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:12px;height:12px;border:solid var(--tinta);border-width:0 3px 3px 0;transform:rotate(45deg);transition:transform .25s}
+details[open] summary::after{transform:rotate(225deg)}
+details p{padding-bottom:1.3rem}
+main section.final{background:var(--acento);text-align:center}
+.final h2{max-width:16ch;margin-inline:auto}.final p{margin:0 auto 2rem}
+.acciones{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem}
+footer{background:var(--tinta);color:#fff;text-align:center;padding:3rem 1.25rem}
+footer p{margin:1.25rem auto 0;display:flex;justify-content:center;gap:1.5rem}
+footer :focus-visible,.paravos :focus-visible{outline-color:#fff}
+.firma{gap:.35rem;font-size:1rem;color:#c8cfdc}
+@media (max-width:860px){
+  nav{display:none}
+  .clases,.preguntas{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .marca img{height:46px}
+  .hero .boton,.ebook .boton,.final .boton,.paneles .boton{width:100%}
+  .linea::before{top:17px;height:12px}
+  .punto{width:46px;height:46px;border-width:9px}
+  .linea b{font-size:1.25rem}
+  .linea small{display:none}
+  .aca small{display:block;font-size:.85rem;white-space:nowrap}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="saltar" href="#niveles">Ir al contenido</a>
+<header class="barra">
+  <a href="#inicio" class="marca"><img src="logo.jpg" alt="Bright English Studio" width="900" height="470"></a>
+  <nav aria-label="Secciones"><a href="#niveles">Niveles</a><a href="#clases">Cómo son las clases</a><a href="#preguntas">Preguntas</a></nav>
+  <a class="boton chico" href="https://wa.me/5491121658222?text=Hola%20Flor!%20Quiero%20reservar%20una%20clase.%20Mis%20horarios%20disponibles%20son%3A%20" target="_blank" rel="noopener">Reservar</a>
+</header>
+<main>
+<section id="inicio" class="hero">
+  <div class="hero-texto">
+    <h1>Arrancá en la estación cero.</h1>
+    <p>Clases online de inglés para empezar desde el principio, aunque en la escuela no te haya quedado nada.</p>
+    <a class="boton" href="https://wa.me/5491121658222?text=Hola%20Flor!%20Quiero%20reservar%20una%20clase.%20Mis%20horarios%20disponibles%20son%3A%20" target="_blank" rel="noopener">Reservar mi primera clase</a>
+  </div>
+  <ol class="linea" aria-label="Recorrido de niveles">
+    <li class="aca"><a href="#niveles" data-ir="0"><span class="punto"></span><b>Cero</b><small>Estás acá</small></a></li><li><a href="#niveles" data-ir="1"><span class="punto"></span><b>A1</b><small>Primeras frases</small></a></li><li><a href="#niveles" data-ir="2"><span class="punto"></span><b>A2</b><small>Tu día a día</small></a></li><li><a href="#niveles" data-ir="3"><span class="punto"></span><b>B1</b><small>Conversar</small></a></li><li><a href="#niveles" data-ir="4"><span class="punto"></span><b>B2</b><small>Soltarte</small></a></li>
+  </ol>
+</section>
+
+<section id="niveles" class="paradas">
+  <h2>¿En qué parada estás?</h2>
+  <p class="intro">Tocá una y mirá qué vas a lograr. Si no sabés cuál es la tuya, lo vemos en la primera charla.</p>
+  <div class="selector" role="group" aria-label="Elegí tu nivel">
+    <button type="button" aria-pressed="true" data-nivel="0">Cero</button><button type="button" aria-pressed="false" data-nivel="1">A1</button><button type="button" aria-pressed="false" data-nivel="2">A2</button><button type="button" aria-pressed="false" data-nivel="3">B1</button><button type="button" aria-pressed="false" data-nivel="4">B2</button>
+  </div>
+  <div class="paneles" aria-live="polite">
+    <article data-panel="0"><h3>Cero: Estás acá</h3><p>No importa si no sabés nada o si ya te olvidaste todo. Arrancamos desde el principio, sin apuro y sin vergüenza de preguntar.</p><a class="boton" href="https://wa.me/5491121658222?text=Hola%20Flor!%20Quiero%20empezar%20ingl%C3%A9s%20desde%20cero.%20%C2%BFCoordinamos%20una%20clase%3F" target="_blank" rel="noopener">Empezar desde acá</a></article><article data-panel="1"><h3>A1: Primeras frases</h3><p>Presentarte, hablar de vos y de tu día, entender preguntas simples.</p><a class="boton" href="https://wa.me/5491121658222?text=Hola%20Flor!%20Me%20interesa%20el%20nivel%20A1.%20%C2%BFCoordinamos%20una%20clase%3F" target="_blank" rel="noopener">Empezar desde acá</a></article><article data-panel="2"><h3>A2: Tu día a día</h3><p>Contar lo que hiciste, hacer planes y manejarte en situaciones cotidianas.</p><a class="boton" href="https://wa.me/5491121658222?text=Hola%20Flor!%20Me%20interesa%20el%20nivel%20A2.%20%C2%BFCoordinamos%20una%20clase%3F" target="_blank" rel="noopener">Empezar desde acá</a></article><article data-panel="3"><h3>B1: Conversar</h3><p>Sostener una charla, dar tu opinión y entender lo principal de lo que escuchás.</p><a class="boton" href="https://wa.me/5491121658222?text=Hola%20Flor!%20Me%20interesa%20el%20nivel%20B1.%20%C2%BFCoordinamos%20una%20clase%3F" target="_blank" rel="noopener">Empezar desde acá</a></article><article data-panel="4"><h3>B2: Soltarte</h3><p>Hablar con más fluidez y confianza sobre temas variados.</p><a class="boton" href="https://wa.me/5491121658222?text=Hola%20Flor!%20Me%20interesa%20el%20nivel%20B2.%20%C2%BFCoordinamos%20una%20clase%3F" target="_blank" rel="noopener">Empezar desde acá</a></article>
+  </div>
+</section>
+
+<section class="paravos">
+  <h2>Subite si te pasa esto</h2>
+  <ul><li>Nunca estudiaste inglés y querés arrancar</li><li>En la escuela te costó y quedaste con dudas</li><li>Sentís que estudiaste años y no aprendiste nada</li><li>Querés una base firme antes de seguir avanzando</li></ul>
+</section>
+
+<section id="clases" class="clases">
+  <div>
+    <h2>Cómo es el viaje</h2>
+    <ol class="recorrido"><li><h3>Me escribís</h3><p>Me contás qué sabés y para qué querés el inglés.</p></li><li><h3>Elegimos horario</h3><p>Coordinamos tus clases online.</p></li><li><h3>Empezás</h3><p>Clases desde tu casa, con material para repasar.</p></li></ol>
+  </div>
+  <div class="profe">
+    
+    <h2>Hola, soy Flor</h2>
+    <p>Soy Flor, profe de inglés. Trabajo en escuelas y en Bright doy clases online pensadas para empezar desde el principio, sin apuro y sin vergüenza de preguntar.</p>
+    <p class="lema" lang="en">Learn English with confidence</p>
+  </div>
+</section>
+
+<section class="ebook">
+  <div><h2>Próxima estación: la guía de estudio</h2><p>Estoy preparando una guía de estudio en formato ebook para repasar por tu cuenta.</p></div>
+  <a class="boton" href="https://wa.me/5491121658222?text=Hola%20Flor!%20Avisame%20cuando%20salga%20el%20ebook." target="_blank" rel="noopener">Avisame cuando salga</a>
+</section>
+
+<section id="preguntas" class="preguntas">
+  <h2>Preguntas antes de subir</h2>
+  <div><details><summary>¿Las clases son presenciales?</summary><p>No, son online.</p></details><details><summary>No sé nada de inglés, ¿puedo empezar?</summary><p>Sí. Es justamente la especialidad: empezar desde cero.</p></details><details><summary>¿Cómo recibo el material?</summary><p>En PDF, para que lo tengas y puedas repasar cuando quieras.</p></details></div>
+</section>
+
+<section class="final">
+  <h2>El tren sale cuando vos quieras.</h2>
+  <p>Escribime y coordinamos tu primera clase.</p>
+  <div class="acciones"><a class="boton" href="https://wa.me/5491121658222?text=Hola%20Flor!%20Quiero%20reservar%20una%20clase.%20Mis%20horarios%20disponibles%20son%3A%20" target="_blank" rel="noopener">Reservar mi primera clase</a><a class="boton borde" href="https://wa.me/5491121658222?text=Hola%20Flor!%20Vi%20tu%20web%20y%20quiero%20consultar%20por%20las%20clases." target="_blank" rel="noopener">Hacer una consulta</a></div>
+</section>
+</main>
+<footer>
+  <a href="#inicio" class="marca"><img src="logo.jpg" alt="Bright English Studio" width="900" height="470"></a>
+  <p><a href="https://www.instagram.com/bright.englishstudio" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/5491121658222?text=Hola%20Flor!%20Vi%20tu%20web%20y%20quiero%20consultar%20por%20las%20clases." target="_blank" rel="noopener">WhatsApp</a></p>
+  <p class="firma">Hecho por <a href="https://ademasistemas.com" target="_blank" rel="noopener">ADEMA Sistemas</a></p>
+</footer>
+<script>
+document.documentElement.classList.add('js');
+const botones = document.querySelectorAll('[data-nivel]');
+const paneles = document.querySelectorAll('[data-panel]');
+function elegir(i) {
+  botones.forEach((b) => b.setAttribute('aria-pressed', b.dataset.nivel === i));
+  paneles.forEach((p) => { p.hidden = p.dataset.panel !== i; });
+}
+botones.forEach((b) => b.addEventListener('click', () => elegir(b.dataset.nivel)));
+document.querySelectorAll('[data-ir]').forEach((a) => a.addEventListener('click', () => elegir(a.dataset.ir)));
+elegir('0');
+</script>
+</body>
+</html>
